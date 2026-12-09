@@ -1,0 +1,2 @@
+Deposito;Centro;Universidade;Aeroporto
+Centro;Hospital

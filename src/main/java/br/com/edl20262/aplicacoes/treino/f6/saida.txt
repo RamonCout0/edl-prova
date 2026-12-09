@@ -1,0 +1,4 @@
+ATENDIDO Paco papagaio
+ATENDIDO Mel cachorro
+FILA Nino gato
+TAMANHO 1

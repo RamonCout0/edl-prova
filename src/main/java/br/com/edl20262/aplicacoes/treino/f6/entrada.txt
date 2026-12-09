@@ -1,0 +1,6 @@
+5
+COMUM Mel cachorro
+COMUM Nino gato
+URGENTE Paco papagaio
+ATENDER
+ATENDER

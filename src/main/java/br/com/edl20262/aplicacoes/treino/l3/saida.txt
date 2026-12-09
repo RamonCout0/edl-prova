@@ -1,0 +1,4 @@
+INSERIDA true
+ROTA Deposito -> Centro -> Hospital -> Universidade -> Aeroporto
+INICIO Deposito
+FIM Aeroporto
